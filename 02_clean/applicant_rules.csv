@@ -1,0 +1,72 @@
+pattern,firm,type,hq_country,note
+\bNVIDIA\b|\bMELLANOX\b,Nvidia,COMPUTE,US,Mellanox acquired 2020: harmonised to the 2023 parent (D9)
+\bINTEL\b,Intel,COMPUTE,US,
+\bADVANCED MICRO DEVICES\b|\bAMD\b|\bXILINX\b,AMD,COMPUTE,US,Xilinx acquired 2022
+\bGOOGLE\b|\bALPHABET\b,Google (Alphabet),COMPUTE,US,
+\bMICROSOFT\b,Microsoft,COMPUTE,US,
+\bAMAZON\b,Amazon,COMPUTE,US,
+\bFACEBOOK\b|\bMETA PLATFORMS\b,Meta,COMPUTE,US,
+\bORACLE\b,Oracle,COMPUTE,US,[CHECK] type
+\bBAIDU\b,Baidu,COMPUTE,CN,
+\bALIBABA\b|\bALIPAY\b|\bALIYUN\b,Alibaba,COMPUTE,CN,
+\bTENCENT\b,Tencent,COMPUTE,CN,
+\bBYTEDANCE\b|\bDOUYIN\b,ByteDance,COMPUTE,CN,
+\bHUAWEI\b,Huawei,SYSTEMS,CN,[DECIDE] servers + data-centre infrastructure (Huawei Digital Power); record the choice in decisions.md
+\bXFUSION\b|\bCHAOJU\b,xFusion,SYSTEMS,CN,ex-Huawei x86 servers (2021); [DECIDE] separate firm or Huawei
+\bINTERNATIONAL BUSINESS MACHINES\b|\bIBM\b,IBM,SYSTEMS,US,
+\bDELL\b|\bEMC IP HOLDING\b,Dell,SYSTEMS,US,[CHECK] EMC IP Holding files for Dell
+\bHEWLETT PACKARD ENTERPRISE\b|\bCRAY\b,HPE,SYSTEMS,US,Cray acquired 2019
+\bHEWLETT[- ]PACKARD DEVELOPMENT\b|\bHP DEVELOPMENT\b|\bHP INC\b,HP Inc,OTHER,US,[CHECK] PCs and printers after the 2015 split; not HPE
+\bLENOVO\b,Lenovo,SYSTEMS,CN,
+\bINSPUR\b|\bZHENGZHOU YUNHAI\b,Inspur,SYSTEMS,CN,[CHECK] Zhengzhou Yunhai is an Inspur subsidiary
+\bSUGON\b|\bDAWNING\b,Sugon,SYSTEMS,CN,
+\bNEW H3C\b|\bH3C\b,H3C,SYSTEMS,CN,
+\bZTE\b,ZTE,SYSTEMS,CN,
+\bQUANTA\b,Quanta,SYSTEMS,TW,
+\bINVENTEC\b,Inventec,SYSTEMS,TW,
+\bWISTRON\b|\bWIWYNN\b,Wistron,SYSTEMS,TW,[DECIDE] Wiwynn (Wistron subsidiary) merged or separate
+\bHON HAI\b|\bHONGFUJIN\b|\bFOXCONN\b|\bFULIAN\b|\bFII\b,Foxconn (Hon Hai),SYSTEMS,TW,
+\bSUPER MICRO\b,Supermicro,SYSTEMS,US,
+\bFUJITSU\b,Fujitsu,SYSTEMS,JP,
+\bGIGA[- ]?BYTE\b,Gigabyte,SYSTEMS,TW,
+\bASUSTEK\b|\bASUS\b,ASUS,SYSTEMS,TW,
+\bCISCO\b,Cisco,SYSTEMS,US,
+\bNEC CORP\b,NEC,SYSTEMS,JP,
+\bBULL SAS\b|\bATOS\b|\bEVIDEN\b,Atos/Eviden (Bull),SYSTEMS,FR,EU HPC maker with direct liquid cooling
+\bVERTIV\b|\bLIEBERT\b|\bEMERSON NETWORK POWER\b,Vertiv,COOLING,US,
+\bSCHNEIDER ELECTRIC\b|\bAMERICAN POWER CONVERSION\b,Schneider Electric,COOLING,FR,APC is Schneider
+\bDELTA ELECTRONICS\b,Delta Electronics,COOLING,TW,
+\bSTULZ\b,Stulz,COOLING,DE,
+\bRITTAL\b,Rittal,COOLING,DE,
+\bCOOLIT\b,CoolIT Systems,COOLING,CA,
+\bASETEK\b,Asetek,COOLING,DK,
+\bLIQUIDSTACK\b,LiquidStack,COOLING,US,
+\bSUBMER\b,Submer,COOLING,ES,
+\bGREEN REVOLUTION COOLING\b,GRC,COOLING,US,
+\bICEOTOPE\b,Iceotope,COOLING,GB,
+\bZUTACORE\b,ZutaCore,COOLING,US,
+\bJETCOOL\b,JetCool,COOLING,US,
+\bMOTIVAIR\b,Motivair,COOLING,US,
+\bENVICOOL\b,Envicool,COOLING,CN,
+\bSHENLING\b,Shenling,COOLING,CN,
+\bNVENT\b,nVent,COOLING,GB,[CHECK] headquarters
+\bJOHNSON CONTROLS\b,Johnson Controls,COOLING,IE,
+\bCARRIER\b,Carrier,COOLING,US,[CHECK] the word also appears in non-HVAC names
+\bTRANE\b,Trane,COOLING,IE,
+\bDAIKIN\b,Daikin,COOLING,JP,
+\bGREE\b,Gree,COOLING,CN,
+\bMIDEA\b,Midea,COOLING,CN,
+\bHAIER\b,Haier,COOLING,CN,
+\bMUNTERS\b,Munters,COOLING,SE,
+\bAIREDALE\b,Airedale,COOLING,GB,
+\bMODINE\b,Modine,COOLING,US,
+\bBOYD\b,Boyd,COOLING,US,
+\bOVH\b,OVHcloud,OPERATOR,FR,
+\bEQUINIX\b,Equinix,OPERATOR,US,
+\bDIGITAL REALTY\b,Digital Realty,OPERATOR,US,
+\bCHINA MOBILE\b,China Mobile,OPERATOR,CN,
+\bCHINA TELECOM\b,China Telecom,OPERATOR,CN,
+\bCHINA UNICOM\b,China Unicom,OPERATOR,CN,
+\bSTATE GRID\b,State Grid,OPERATOR,CN,
+\bCHINA SOUTHERN POWER GRID\b,China Southern Power Grid,OPERATOR,CN,
+UNIV|INSTITUTE|\bINST\b|COLLEGE|ACADEMY|SCHOOL|CNRS|FRAUNHOFER|NATIONAL LAB,,ACADEMIC,,firm left empty: the name itself is kept
